@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <body>
+      <h1>JOKE GENERATOR APP</h1>
+      <div class="container">
+        <span id="sp1">Select category</span><br />
+        <div class="id1">
+          <label
+            ><input type="radio" value="Any" name="option" checked  id="any"  onclick="Custom()"/> Any</label
+          ><br />
+          <label
+            ><input type="radio" value="Custom" name="option" id="Custom" onclick="Custom()" /> Custom:</label
+          ><br />
+          <label
+            ><input class="category" type="checkbox" value="Programming" id="Programming"/>
+             <span class="p1"> Programming</span></label
+          >
+          <label
+            ><input class="category" type="checkbox" value="Misc" id="Misc" />
+            <span class="p1">Misc</span></label
+          >
+          <label
+            ><input class="category" type="checkbox" value="Spooky" id="Spooky" />
+            <span class="p1">Spooky</span></label
+          >
+        </div>
+
+        <span id="sp2">Select flags to blacklist</span><br />
+        <div class="id2">
+          <label
+            ><input class="flag" type="checkbox" value="nsfw" /> NSFW</label
+          >
+          <label
+            ><input class="flag" type="checkbox" value="religious" />
+            Religious</label
+          >
+          <label
+            ><input class="flag" type="checkbox" value="political" />
+            Political</label
+          ><br>
+          <label
+            ><input class="flag" type="checkbox" value="racist" /> Racist</label
+          >
+        </div>
+
+        <span id="sp3">Select joke type</span><br />
+        <div class="id3">
+          <label><input type="checkbox" id="single" /> Single</label>
+          <label><input type="checkbox" id="twopart" /> Two Part</label>
+        </div>
+      </div>
+      <div class="b1">
+      <button onclick="getJokes()">Get Joke</button>
+      <p id="joke"></p>
+      </div>
+      <script src="./script.js"></script>
+    </body>
+  </body>
+</html>
